@@ -1,0 +1,22 @@
+from app.db.models import (  # noqa: F401
+    AuditLog,
+    BackupRecord,
+    Document,
+    DocumentAccessPermission,
+    DocumentFile,
+    DocumentProject,
+    DocumentType,
+    EthiopianYear,
+    OCRResult,
+    OCRReviewHistory,
+    Permission,
+    Project,
+    Role,
+    RolePermission,
+    Section,
+    User,
+    UserRole,
+    UserSection,
+    UserSession,
+)
+from app.db.session import Base  # noqa: F401

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="Senselet Construction P.L.C.">
+  <!-- Outer architectural circle arc (top-left to top-right) -->
+  <path d="M8.2 15.8A13.5 13.5 0 0 1 30.8 11.4" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Lower base arc -->
+  <path d="M7.5 24.5A13.5 13.5 0 0 0 32.8 26.2" stroke="#4ADE80" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Stepped construction towers -->
+  <rect x="13" y="15" width="4.5" height="12" rx="1" fill="#93C5FD"/>
+  <rect x="19" y="10" width="5" height="17" rx="1" fill="#FFFFFF"/>
+  <rect x="25.5" y="18" width="4" height="9" rx="1" fill="#60A5FA"/>
+  <!-- Window accents -->
+  <rect x="20.7" y="12.5" width="1.6" height="2" fill="#0F2A43"/>
+  <rect x="20.7" y="16.2" width="1.6" height="2" fill="#0F2A43"/>
+  <rect x="14.5" y="17.5" width="1.5" height="2" fill="#0F2A43"/>
+  <!-- Horizon line -->
+  <path d="M9.5 28.5H31.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+</svg>
